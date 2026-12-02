@@ -251,5 +251,6 @@ int main(){
 	//Display Final Message
 	finalmessage(diff, tries, found, words[choice]);
 
+	system("pause");
 	return 0;
 }
